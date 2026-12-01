@@ -8,6 +8,19 @@ Plugin de Claude Code para ejecutar planes gastando menos tokens sin bajar la ca
 
 Un hook carga la skill automáticamente cada vez que apruebas un plan en plan mode, así no tienes que pedirlo en cada conversación.
 
+## Beneficios
+
+- **Menos gasto en el modelo caro.** Leer el proyecto es lo que más tokens consume. Aquí lo hace Haiku, el modelo más barato, y el modelo principal recibe solo un resumen con rutas y líneas.
+- **Contexto principal más limpio.** Las lecturas quedan en el contexto del subagente, no en tu conversación. La sesión tarda más en llenarse y compactarse, y el modelo principal conserva mejor el hilo.
+- **Sin código duplicado.** explore-haiku busca primero lo que ya existe (helpers, componentes, tipos, estilos), el escritor busca antes de crear algo nuevo, y la sesión principal revisa el diff buscando redundancias.
+- **La calidad no se delega.** El modelo fuerte planifica, decide qué hace cada quien, revisa el diff y verifica con los tests del proyecto. Los subagentes hacen el trabajo mecánico.
+- **No orquesta de más.** Los cambios cortos de 1-2 archivos se hacen directo, porque delegarlos costaría más que hacerlos. Los subagentes se usan solo cuando ahorran.
+- **Trabajo en paralelo.** Pasos independientes que no comparten archivos pueden ir a varios escritores a la vez.
+- **Automático.** Se activa sola al aprobar un plan; no hay que repetir la instrucción en cada conversación.
+- **Multiplataforma.** El hook funciona en bash (macOS, Linux, Git Bash) y en PowerShell.
+
+**Cuándo no aporta mucho:** tareas muy pequeñas, o proyectos de pocos archivos que el modelo principal puede leer de una vez. Ahí la skill simplemente hace el trabajo directo.
+
 ## Instalación
 
 En Claude Code:
