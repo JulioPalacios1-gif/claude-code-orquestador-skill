@@ -26,8 +26,8 @@ Un hook carga la skill automáticamente cada vez que apruebas un plan en plan mo
 En Claude Code:
 
 ```
-/plugin marketplace add USUARIO/orquestador-claude
-/plugin install orquestador@orquestador-claude
+/plugin marketplace add JulioPalacios1-gif/claude-code-orquestador-skill
+/plugin install orquestador@claude-code-orquestador-skill
 ```
 
 Abre una sesión nueva para que cargue el hook y los agentes.

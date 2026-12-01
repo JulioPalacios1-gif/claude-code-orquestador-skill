@@ -1,8 +1,8 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "orquestador-claude",
+  "name": "claude-code-orquestador-skill",
   "description": "Orquestación de planes con subagentes baratos para Claude Code.",
-  "owner": { "name": "Julio" },
+  "owner": { "name": "Julio", "url": "https://github.com/JulioPalacios1-gif" },
   "plugins": [
     {
       "name": "orquestador",
