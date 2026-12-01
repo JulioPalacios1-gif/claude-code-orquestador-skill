@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "ExitPlanMode",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PostToolUse\",\"additionalContext\":\"Plan aprobado. Antes de implementar, carga la skill orquestador:orquestador (Skill tool) y ejecuta el plan con ella: agente orquestador:explore-haiku para mapear y encontrar codigo reutilizable, agente orquestador:escritor para los pasos sustanciales, y tu revisas el diff y verificas. Los cambios cortos de 1-2 archivos hazlos directo.\"}}'"
+          }
+        ]
+      }
+    ]
+  }
+}

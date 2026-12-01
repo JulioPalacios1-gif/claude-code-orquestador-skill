@@ -1,0 +1,8 @@
+{
+  "name": "orquestador",
+  "version": "1.0.0",
+  "description": "Ejecuta planes de Claude Code ahorrando tokens: un agente en Haiku lee el proyecto, uno en Sonnet escribe el código y la sesión principal decide y revisa, sin dejar código duplicado.",
+  "author": { "name": "Julio" },
+  "license": "MIT",
+  "keywords": ["subagentes", "tokens", "haiku", "sonnet", "orquestacion", "plan-mode"]
+}

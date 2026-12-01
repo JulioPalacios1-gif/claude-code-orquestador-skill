@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "orquestador-claude",
+  "description": "Orquestación de planes con subagentes baratos para Claude Code.",
+  "owner": { "name": "Julio" },
+  "plugins": [
+    {
+      "name": "orquestador",
+      "description": "Haiku lee, Sonnet escribe, la sesión principal decide y revisa. Se activa sola al aprobar un plan.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
